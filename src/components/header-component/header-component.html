@@ -1,0 +1,15 @@
+<header class="mb-2">
+  <nav class="commonHead">
+    <img src="/assets/icons/patient.png" alt="Logo" width="50" height="50" />
+    <div>
+      <h3 class="title">{{ title }} Portal</h3>
+      <p class="greet">Welcome {{ name }}</p>
+    </div>
+    <!-- Button to open modal -->
+    <button class="btn btn-primary availableButton" (click)="showAvailabilityModal = true">
+      Manage Availability
+    </button>
+  </nav>
+</header>
+
+<app-manage-availability class="bg-light" *ngIf="showAvailabilityModal"></app-manage-availability>
